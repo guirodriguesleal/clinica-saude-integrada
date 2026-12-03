@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Projeto Clínica Saúde Integrada
+clinica_agent/.env
+data/*.json
+.adk/
+*.code-workspace
